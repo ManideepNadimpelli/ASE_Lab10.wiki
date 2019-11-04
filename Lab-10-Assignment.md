@@ -14,14 +14,11 @@
 
 2. Logged in to Heroku using Heroku login command.
 ![](https://github.com/ManideepNadimpelli/ASE_Lab10/blob/master/Screenshots/2.1.PNG)
-
 ![](https://github.com/ManideepNadimpelli/ASE_Lab10/blob/master/Screenshots/2.2.PNG)
-
 ![](https://github.com/ManideepNadimpelli/ASE_Lab10/blob/master/Screenshots/2.3.PNG)
 
 3. Added npm and node versions in pacakage.json. Created Procfile 
 ![](https://github.com/ManideepNadimpelli/ASE_Lab10/blob/master/Screenshots/3.1.PNG)
-
 ![](https://github.com/ManideepNadimpelli/ASE_Lab10/blob/master/Screenshots/3.2.PNG)
 
 4. In index.js file Added process.env.PORT || 3000 .
@@ -32,7 +29,6 @@
 * git commit -am "Lab10"
 * git push heroku master
 ![](https://github.com/ManideepNadimpelli/ASE_Lab10/blob/master/Screenshots/5.1.PNG)
-
 ![](https://github.com/ManideepNadimpelli/ASE_Lab10/blob/master/Screenshots/5.2.PNG)
 
 6. Deployed the application to Heroku successfully. The URL of my application is [https://manideep-ase-lab10.herokuapp.com/](https://manideep-ase-lab10.herokuapp.com/).
